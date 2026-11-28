@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:31:36.979Z",
+  "generated_at": "2026-11-28T16:31:39.298Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -120,6 +120,30 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-11-26T18:12:03.412Z",
       "last_pushed_at": "2026-11-26T18:12:03.412Z"
+    },
+    "math:34": {
+      "kind": "math",
+      "id": "34",
+      "title": "Least Squares and the Normal Equations",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/math-problems/34",
+      "path": "math/0034-least-squares-and-the-normal-equations",
+      "first_solved_at": "2026-11-28T15:51:49.104Z",
+      "last_pushed_at": "2026-11-28T15:51:49.104Z"
+    },
+    "problem:14": {
+      "kind": "problem",
+      "id": "14",
+      "title": "Linear Regression Using Normal Equation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/14",
+      "path": "problems/0014-linear-regression-using-normal-equation",
+      "first_solved_at": "2026-11-28T16:30:42.701Z",
+      "last_pushed_at": "2026-11-28T16:30:42.701Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
