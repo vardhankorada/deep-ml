@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**18** solved · 9 problems · 1 labs · 8 math · 0 intuition
+**19** solved · 9 problems · 1 labs · 8 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Least Squares and the Normal Equations](https://www.deep-ml.com/math-problems/34) | medium | 2026-11-28 | [solution](math/0034-least-squares-and-the-normal-equations) |
 | [Matrix Multiplication](https://www.deep-ml.com/math-problems/10) | medium | 2026-11-24 | [solution](math/0010-matrix-multiplication) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-11-26 | [solution](math/0014-orthogonality-and-projections) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Average speed](https://www.deep-ml.com/intuition/average-speed) | easy | 2026-12-14 | [solution](intuition/average-speed-average-speed) |
 
 ---
 
